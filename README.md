@@ -10,6 +10,7 @@ This repo also ships a **skill series**: practical, sellable Agent Skills writte
 | ---: | --- | --- |
 | 1 | [AI Findability Audit](skills/01-ai-findability-audit/) | Checks whether search engines and AI assistants can read a business site, then writes an evidence-backed fix list and the questions customers would actually ask. |
 | 2 | [On-Page and Technical SEO Pack](skills/02-on-page-seo-pack/) | Audits titles, headings, internal links, canonicals, schema, and intent match on existing pages. Complementary to Day 1 (classic SEO, not AI findability). |
+| 3 | [Meta and Google Ads Manager](skills/03-meta-google-ads-manager/) | Reviews paid-search and paid-social performance from real exports, flags wasted spend, and drafts changes that wait for human approval. |
 
 The full 30-day plan stays off this repo so each day can stand on its own.
 

@@ -13,6 +13,7 @@ This repo also ships a **skill series**: practical, sellable Agent Skills writte
 | 3 | [Meta and Google Ads Manager](skills/03-meta-google-ads-manager/) | Reviews paid-search and paid-social performance from real exports, flags wasted spend, and drafts changes that wait for human approval. |
 | 4 | [Landing Page Converter](skills/04-landing-page-converter/) | Diagnoses a weak landing page and rebuilds it from the firm's real offer and proof, with variations for a human to choose. |
 | 5 | [X Content and Slideshow](skills/05-x-content-slideshow/) | Drafts X posts, threads, and carousel/slideshow slides in the firm's real voice. Nothing is posted until it is approved. |
+| 6 | [App Designer, Paywall and Store Assets](skills/06-app-designer-store-assets/) | Designs app screens, a transparent paywall, and App Store or Play listing assets from real features. Pricing ideas are labelled as tests. |
 
 The full 30-day plan stays off this repo so each day can stand on its own.
 

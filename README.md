@@ -2,7 +2,7 @@
 
 Repo for AI agent skills, Claude Code swarms, and products we can sell.
 
-This repo now also ships a **daily skill series**: one practical, sellable Agent Skill each day, written so you can drop it into Claude Code, GitHub Copilot, or Grok, or hand it to Claude Code to publish on a website.
+This repo now also ships a **daily skill series**: one practical, sellable Agent Skill each day, written so you can drop it into Claude Code, GitHub Copilot, or Grok, or hand it to Claude Code to publish on the Library at [buildai.here](https://buildai.here/library).
 
 ## Released skills
 
@@ -25,7 +25,7 @@ GitHub Copilot and other tools that read the [Agent Skills](https://agentskills.
 
 ## Website handoff
 
-See [docs/WEBSITE-HANDOFF.md](docs/WEBSITE-HANDOFF.md) and [CLAUDE.md](CLAUDE.md) for a short brief you can give Claude Code when you want a newly released skill added to a website. This repo does not modify any website repository.
+New skills should be published in the **Library** on [Build AI Here](https://buildai.here/library), not on rhyshume.co.uk. See [docs/WEBSITE-HANDOFF.md](docs/WEBSITE-HANDOFF.md) and [CLAUDE.md](CLAUDE.md) for the merge/publish process and a ready-to-paste prompt for Claude Code. This catalogue repo does not modify the website repository.
 
 ## Example Landing Page
 

@@ -1,0 +1,15 @@
+FICTIONAL TEST SAMPLE - safe version of the same change.
+diff --git a/app/routes.py b/app/routes.py
+--- a/app/routes.py
++++ b/app/routes.py
+@@ -1,4 +1,12 @@
+ from flask import Flask, request, render_template, abort
++from flask_login import current_user, login_required
++import os
++STRIPE_KEY = os.environ["STRIPE_KEY"]
++
++@app.route("/search")
++def search():
++    q = request.args.get("q", "")
++    rows = db.execute("SELECT * FROM products WHERE name LIKE ?", (f"%{q}%",)).fetchall()
++    return render_template("results.html", q=q, rows=rows)

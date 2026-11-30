@@ -1,0 +1,33 @@
+FICTIONAL TEST SAMPLE - deliberately vulnerable, not from any real project.
+diff --git a/app/routes.py b/app/routes.py
+--- a/app/routes.py
++++ b/app/routes.py
+@@ -1,6 +1,22 @@
+ from flask import Flask, request, render_template_string
+ import sqlite3, os, hashlib
++
++STRIPE_KEY = "sk_live_51FakeFakeFakeFake000"
+ app = Flask(__name__)
+ 
++@app.route("/search")
++def search():
++    q = request.args.get("q", "")
++    db = sqlite3.connect("shop.db")
++    rows = db.execute(f"SELECT * FROM products WHERE name LIKE '%{q}%'").fetchall()
++    return render_template_string("<p>Results for " + q + "</p>")
++
++@app.route("/invoice/<int:invoice_id>")
++def invoice(invoice_id):
++    db = sqlite3.connect("shop.db")
++    return str(db.execute("SELECT * FROM invoices WHERE id = ?", (invoice_id,)).fetchone())
++
++@app.route("/ping")
++def ping():
++    os.system("ping -c 1 " + request.args["host"])
++    return "ok"
++
++def hash_password(pw):
++    return hashlib.md5(pw.encode()).hexdigest()
++
++if __name__ == "__main__":
++    app.run(debug=True)

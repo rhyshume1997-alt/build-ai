@@ -2,10 +2,39 @@
 
 Repo for AI agent skills, Claude Code swarms, and products we can sell.
 
+This repo now also ships a **daily skill series**: one practical, sellable Agent Skill each day, written so you can drop it into Claude Code, GitHub Copilot, or Grok, or hand it to Claude Code to publish on a website.
+
+## Released skills
+
+| Day | Skill | What it does |
+| ---: | --- | --- |
+| 1 | [AI Findability Audit](skills/01-ai-findability-audit/) | Checks whether search engines and AI assistants can read a business site, then writes an evidence-backed fix list and the questions customers would actually ask. |
+
+Later skills will be added here as they are released. The full 30-day plan stays off this repo so each day can stand on its own.
+
+## How to use a skill
+
+Each released skill lives in `skills/<NN>-<slug>/` and contains:
+
+- `SKILL.md` — the portable Agent Skill (YAML frontmatter + instructions)
+- `README.md` — who it is for, use cases, how to sell it as a service, and compatibility notes
+
+To use it in Claude Code, copy the skill folder to `.claude/skills/<slug>/` (you can drop the numeric prefix) and keep the file named exactly `SKILL.md`. Invoke it with `/ai-findability-audit` or ask Claude to audit a site for findability.
+
+GitHub Copilot and other tools that read the [Agent Skills](https://agentskills.io/specification) format can use the same `SKILL.md`. For Grok Build, the same folder can be dropped into `~/.grok/skills/`, or a path Claude Code already loads may be picked up automatically.
+
+## Website handoff
+
+See [docs/WEBSITE-HANDOFF.md](docs/WEBSITE-HANDOFF.md) and [CLAUDE.md](CLAUDE.md) for a short brief you can give Claude Code when you want a newly released skill added to a website. This repo does not modify any website repository.
+
 ## Example Landing Page
+
 See `landing-page-example.html` for a high-converting page built in the swarm style (multiple variations considered, best kept).
 
 ## 15 Cool Ideas to Make & Sell
+
+These product ideas were already in the repo and remain here as a separate list. The daily series above is the release track.
+
 1. AI Ads Manager Skill - daily reports + auto-pause low performers for Meta/Google.
 2. Landing Page Converter - rebuilds pages based on competitor analysis + conversion best practices.
 3. X Content Swarm - learns your niche, writes posts, plans week, reviews performance.

@@ -2,15 +2,16 @@
 
 Repo for AI agent skills, Claude Code swarms, and products we can sell.
 
-This repo now also ships a **daily skill series**: one practical, sellable Agent Skill each day, written so you can drop it into Claude Code, GitHub Copilot, or Grok, or hand it to Claude Code to publish on the Library at [buildai.here](https://buildai.here/library).
+This repo also ships a **skill series**: practical, sellable Agent Skills written so you can drop them into Claude Code, GitHub Copilot, or Grok, or hand them to Claude Code to publish in the Library at [buildai.here](https://buildai.here/library).
 
 ## Released skills
 
 | Day | Skill | What it does |
 | ---: | --- | --- |
 | 1 | [AI Findability Audit](skills/01-ai-findability-audit/) | Checks whether search engines and AI assistants can read a business site, then writes an evidence-backed fix list and the questions customers would actually ask. |
+| 2 | [On-Page and Technical SEO Pack](skills/02-on-page-seo-pack/) | Audits titles, headings, internal links, canonicals, schema, and intent match on existing pages. Complementary to Day 1 (classic SEO, not AI findability). |
 
-Later skills will be added here as they are released. The full 30-day plan stays off this repo so each day can stand on its own.
+The full 30-day plan stays off this repo so each day can stand on its own.
 
 ## How to use a skill
 
@@ -18,8 +19,9 @@ Each released skill lives in `skills/<NN>-<slug>/` and contains:
 
 - `SKILL.md` — the portable Agent Skill (YAML frontmatter + instructions)
 - `README.md` — who it is for, use cases, how to sell it as a service, and compatibility notes
+- Optional `references/` and `assets/` — checklists, templates, or example files
 
-To use it in Claude Code, copy the skill folder to `.claude/skills/<slug>/` (you can drop the numeric prefix) and keep the file named exactly `SKILL.md`. Invoke it with `/ai-findability-audit` or ask Claude to audit a site for findability.
+To use it in Claude Code, copy the skill folder to `.claude/skills/<folder-name>/` and keep the file named exactly `SKILL.md`. The frontmatter `name` must match that folder name. Invoke it with `/02-on-page-seo-pack` (or the matching name) or just ask for the task in plain language.
 
 GitHub Copilot and other tools that read the [Agent Skills](https://agentskills.io/specification) format can use the same `SKILL.md`. For Grok Build, the same folder can be dropped into `~/.grok/skills/`, or a path Claude Code already loads may be picked up automatically.
 
@@ -33,7 +35,7 @@ See `landing-page-example.html` for a high-converting page built in the swarm st
 
 ## 15 Cool Ideas to Make & Sell
 
-These product ideas were already in the repo and remain here as a separate list. The daily series above is the release track.
+These product ideas were already in the repo and remain here as a separate list. Several now have a released skill in the table above.
 
 1. AI Ads Manager Skill - daily reports + auto-pause low performers for Meta/Google.
 2. Landing Page Converter - rebuilds pages based on competitor analysis + conversion best practices.

@@ -48,3 +48,5 @@ Posts and threads actually read while ranking this series. These are not sales f
 - [r/ClaudeAI: 11 production SEO skills](https://www.reddit.com/r/ClaudeAI/comments/1skc1h5/opensourced_11_claude_skills_for_seo_page_audits/)
 - [r/SaaS: founder selling a 14-skill SEO pack as a one-off product (listed price, no sales volume stated)](https://www.reddit.com/r/SaaS/comments/1x5qvzv/im_experimenting_with_selling_claude_skills/)
 - [X: claude-seo described as a structured audit workflow for Claude Code](https://x.com/tim_tom34325/status/2114536775406293055)
+
+This folder also includes `TESTING.md` and an `examples/` output from a fictional sample run (clearly labelled as an example, not a client result).

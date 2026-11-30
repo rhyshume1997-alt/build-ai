@@ -48,3 +48,5 @@ Posts and threads actually read. No sales volumes were verified:
 - [X: practitioner saying they run client Google and Meta Ads with Claude Code agents](https://x.com/brainzcode/status/2109338702098931782)
 - [X: open-source skills for SEO, Google Ads and Meta Ads, with human approval for wasted-spend actions](https://x.com/akashsairaja/status/2123053612372996492)
 - [X: Google Ads MCP described as read-only reporting; Meta campaign drafts paused until a human goes live](https://x.com/theagenticdaily/status/2111904784311800306)
+
+This folder also includes `TESTING.md` and an `examples/` output from a fictional sample run (clearly labelled as an example, not a client result).

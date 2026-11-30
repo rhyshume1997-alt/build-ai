@@ -47,3 +47,5 @@ Posts and threads actually read. No conversion lifts were verified:
 - [r/SaaS: marketing Claude skills including a landing-page audit](https://www.reddit.com/r/SaaS/comments/1qjbfkn/10_claude_skills_that_actually_changed_how_i_do/)
 - [X: agents auditing a landing page from site and ads data, with changes waiting on approval](https://x.com/Creator_Toolbox/status/2121131381686509693)
 - [X: a landing page built in Claude Code so a business could run Google Ads](https://x.com/patomation/status/2095302342971457978)
+
+This folder also includes `TESTING.md` and an `examples/` output from a fictional sample run (clearly labelled as an example, not a client result).

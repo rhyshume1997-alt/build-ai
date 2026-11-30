@@ -46,3 +46,5 @@ Posts and threads actually read. Author-reported revenue or conversion figures i
 - [r/iosdev: discussion of Apple rejecting toggle paywalls and transparent alternatives](https://www.reddit.com/r/iosdev/comments/1rd7bv6/apple_is_rejecting_toggle_paywalls_now/)
 - [r/AppBusiness: an indie workflow where paywall and store work run as Claude Code skills](https://www.reddit.com/r/AppBusiness/comments/1usio9p/my_ios_app_is_4_months_old_and_does_944_mrr_every/)
 - [r/ClaudeAI: marketing-with-Claude-Code thread that includes onboarding and paywall changes](https://www.reddit.com/r/ClaudeAI/comments/1r13luv/how_do_you_use_claude_code_for_marketing/)
+
+This folder also includes `TESTING.md` and an `examples/` output from a fictional sample run (clearly labelled as an example, not a client result).

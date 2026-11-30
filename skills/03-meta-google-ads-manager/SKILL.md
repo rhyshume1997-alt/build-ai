@@ -98,3 +98,11 @@ User provides a Google Ads search term export for 14 days. One term, "free CAD j
 - **Only screenshots:** transcribe carefully, mark OCR uncertainty, and avoid precise arithmetic you cannot see.
 - **User says "just pause the losers":** still produce the change log and wait for approval of the specific IDs.
 - **User wants organic posts or an SEO audit:** use the content or SEO skills instead.
+
+## Tool notes
+
+- **Claude Code:** copy this folder to `.claude/skills/<folder-name>/` and keep the file named exactly `SKILL.md`. Invoke with `/` plus the frontmatter `name`, or just describe the task.
+- **GitHub Copilot / Agent Skills hosts:** place the folder under `.github/skills/<folder-name>/` (or the path your host loads).
+- **Grok Build:** drop the folder into `~/.grok/skills/`.
+
+See `TESTING.md` for a worked run on a fictional sample, and `examples/` for labelled example output. Those files are not client results.

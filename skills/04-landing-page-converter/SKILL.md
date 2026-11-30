@@ -93,3 +93,11 @@ You find a hero that says "Quality you can trust" and three CTAs (Shop, Blog, Co
 - **Traffic/message mismatch:** fix the hero to match the ad or say the ad should change; do not ignore the mismatch.
 - **User wants SEO or ads work:** point to those skills; only fix the page here.
 - **User wants you to guarantee conversions:** refuse the guarantee.
+
+## Tool notes
+
+- **Claude Code:** copy this folder to `.claude/skills/<folder-name>/` and keep the file named exactly `SKILL.md`. Invoke with `/` plus the frontmatter `name`, or just describe the task.
+- **GitHub Copilot / Agent Skills hosts:** place the folder under `.github/skills/<folder-name>/` (or the path your host loads).
+- **Grok Build:** drop the folder into `~/.grok/skills/`.
+
+See `TESTING.md` for a worked run on a fictional sample, and `examples/` for labelled example output. Those files are not client results.

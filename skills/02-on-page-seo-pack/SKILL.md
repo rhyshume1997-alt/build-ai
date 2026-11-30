@@ -116,3 +116,11 @@ You open the homepage and two service pages. You find a 301 from `http` to `http
 - **Very large site:** sample and say it is a sample.
 - **User asks you to guarantee rankings:** refuse the guarantee and stay with evidence and fixes.
 - **User asks for AI Overview / ChatGPT visibility:** hand off to `01-ai-findability-audit`.
+
+## Tool notes
+
+- **Claude Code:** copy this folder to `.claude/skills/<folder-name>/` and keep the file named exactly `SKILL.md`. Invoke with `/` plus the frontmatter `name`, or just describe the task.
+- **GitHub Copilot / Agent Skills hosts:** place the folder under `.github/skills/<folder-name>/` (or the path your host loads).
+- **Grok Build:** drop the folder into `~/.grok/skills/`.
+
+See `TESTING.md` for a worked run on a fictional sample, and `examples/` for labelled example output. Those files are not client results.

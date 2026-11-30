@@ -93,3 +93,11 @@ You design a paywall that appears after the user logs their first habit, shows m
 - **Hard vs soft paywall:** explain the trade-off in plain language and let the owner choose a test. Do not claim a universal winner for their app.
 - **Previous store rejection:** start from the rejection text they provide.
 - **User wants a website landing page:** use the Landing Page Converter skill.
+
+## Tool notes
+
+- **Claude Code:** copy this folder to `.claude/skills/<folder-name>/` and keep the file named exactly `SKILL.md`. Invoke with `/` plus the frontmatter `name`, or just describe the task.
+- **GitHub Copilot / Agent Skills hosts:** place the folder under `.github/skills/<folder-name>/` (or the path your host loads).
+- **Grok Build:** drop the folder into `~/.grok/skills/`.
+
+See `TESTING.md` for a worked run on a fictional sample, and `examples/` for labelled example output. Those files are not client results.

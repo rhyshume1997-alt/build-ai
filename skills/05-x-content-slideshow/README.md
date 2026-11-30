@@ -48,3 +48,5 @@ Posts and threads actually read. Promotional download or revenue claims in those
 - [r/ClaudeAI: a skill that turns a blog or transcript into ready-to-edit social posts, with a paid variant mentioned by the author](https://www.reddit.com/r/ClaudeAI/comments/1w37izy/i_built_a_free_claude_skill_that_turns_one_blog/)
 - [X: a Claude skill given away as part of a TikTok slideshow workflow](https://x.com/jakecastilloooo/status/2112203908256768509)
 - [X: a Content Calendar Generator described as a free Claude skill](https://x.com/DavidBaum/status/2094682036673949900)
+
+This folder also includes `TESTING.md` and an `examples/` output from a fictional sample run (clearly labelled as an example, not a client result).

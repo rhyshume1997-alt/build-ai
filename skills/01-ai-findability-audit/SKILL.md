@@ -111,6 +111,13 @@ Write a single audit the user can send or publish as a report:
 
 If the user also asked for fixes, attach a change list or a local branch summary. Still do not push or deploy without explicit approval.
 
+
+## Example
+
+User: "Audit whether search engines and assistants can read this fabrication-site fixture."
+
+You open the homepage and contact fixture, record missing robots.txt and sitemap, note that the offer exists only inside a `<script>`, and flag a NAP mismatch without choosing a "correct" address. You do not invent rankings or an AI-citation result. A labelled worked example is in `examples/EXAMPLE-audit.md`.
+
 ## Edge cases
 
 - **Site is down or blocked:** report the error and stop rather than inventing structure from a cached memory of the brand.
@@ -118,3 +125,11 @@ If the user also asked for fixes, attach a change list or a local branch summary
 - **Ecommerce or brochure site with no location:** still audit access and clarity; skip local-profile checks you cannot do.
 - **Multiple domains or www mismatch:** record redirect behaviour; do not assume which host is canonical without evidence.
 - **User asks you to guarantee AI citations:** refuse the guarantee and stay with evidence and fixes.
+
+## Tool notes
+
+- **Claude Code:** copy this folder to `.claude/skills/<folder-name>/` and keep the file named exactly `SKILL.md`. Invoke with `/` plus the frontmatter `name`, or just describe the task.
+- **GitHub Copilot / Agent Skills hosts:** place the folder under `.github/skills/<folder-name>/` (or the path your host loads).
+- **Grok Build:** drop the folder into `~/.grok/skills/`.
+
+See `TESTING.md` for a worked run on a fictional sample, and `examples/` for labelled example output. Those files are not client results.

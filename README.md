@@ -25,7 +25,8 @@ Each released skill lives in `skills/<NN>-<slug>/` and contains:
 
 - `SKILL.md` — the portable Agent Skill (YAML frontmatter + instructions)
 - `README.md` — who it is for, use cases, how to sell it as a service, and compatibility notes
-- Optional `references/` and `assets/` — checklists, templates, or example files
+- `TESTING.md` and `examples/` — a simple test run and labelled example output (fictional or public samples, not client results)
+- Optional `references/`, `assets/`, `scripts/`, and `tests/` — checklists, templates, helpers, or fixtures
 
 To use it in Claude Code, copy the skill folder to `.claude/skills/<folder-name>/` and keep the file named exactly `SKILL.md`. The frontmatter `name` must match that folder name. Invoke it with `/02-on-page-seo-pack` (or the matching name) or just ask for the task in plain language.
 

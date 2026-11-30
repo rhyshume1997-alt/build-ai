@@ -98,3 +98,11 @@ You write a voice card from those six posts, then three drafts that mention only
 - **User asks you to post now:** still show the drafts and get explicit approval for the exact text.
 - **Thin source material:** ask for more facts rather than padding.
 - **User wants ads or SEO:** switch to those skills.
+
+## Tool notes
+
+- **Claude Code:** copy this folder to `.claude/skills/<folder-name>/` and keep the file named exactly `SKILL.md`. Invoke with `/` plus the frontmatter `name`, or just describe the task.
+- **GitHub Copilot / Agent Skills hosts:** place the folder under `.github/skills/<folder-name>/` (or the path your host loads).
+- **Grok Build:** drop the folder into `~/.grok/skills/`.
+
+See `TESTING.md` for a worked run on a fictional sample, and `examples/` for labelled example output. Those files are not client results.

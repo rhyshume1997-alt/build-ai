@@ -64,3 +64,5 @@ These are X posts actually read while researching the series, not endorsements, 
 - [shreyvijayvargiya on discovery through AI search as well as Google](https://x.com/treyvijay/status/2127410361779339442)
 - [mojesko on SKILL.md running in ChatGPT, Cursor, and Copilot](https://x.com/mojeskoqq/status/2113623185316884826)
 - [Tokens BD on Agent Skills as a portable format](https://x.com/tokensbd/status/2121194607656730643)
+
+This folder also includes `TESTING.md` and an `examples/` output from a fictional sample run (clearly labelled as an example, not a client result).

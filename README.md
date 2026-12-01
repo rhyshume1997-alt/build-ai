@@ -16,6 +16,7 @@ This repo also ships a **skill series**: practical, sellable Agent Skills writte
 | 6 | [App Designer, Paywall and Store Assets](skills/06-app-designer-store-assets/) | Designs app screens, a transparent paywall, and App Store or Play listing assets from real features. Pricing ideas are labelled as tests. |
 | 7 | [Security and PR Review](skills/07-security-pr-review/) | Reviews a pull request or pending diff for security issues and merge-readiness, with file:line findings and suggested fixes. Read-only until a human asks for a change. |
 | 8 | [Cold Email and GTM Pack](skills/08-cold-email-gtm-pack/) | Builds an ICP brief, sourced prospect research, a personalised first-touch draft and one follow-up. Drafts only; opt-out and postal address required; no invented facts. |
+| 9 | [Enquiry Triage and Reply Drafts](skills/09-enquiry-triage-drafts/) | Sorts new website, email and message enquiries by category and priority, lists missing information, and drafts replies from the business's own facts. Drafts only; no invented prices or dates. |
 
 The full 30-day plan stays off this repo so each day can stand on its own.
 

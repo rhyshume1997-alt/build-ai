@@ -18,6 +18,7 @@ This repo also ships a **skill series**: practical, sellable Agent Skills writte
 | 8 | [Cold Email and GTM Pack](skills/08-cold-email-gtm-pack/) | Builds an ICP brief, sourced prospect research, a personalised first-touch draft and one follow-up. Drafts only; opt-out and postal address required; no invented facts. |
 | 9 | [Enquiry Triage and Reply Drafts](skills/09-enquiry-triage-drafts/) | Sorts new website, email and message enquiries by category and priority, lists missing information, and drafts replies from the business's own facts. Drafts only; no invented prices or dates. |
 | 10 | [Quote Follow-up Drafter](skills/10-quote-follow-up-drafter/) | Turns a sent quote into a short, factual follow-up draft with the exact price, the real expiry date and one clear next question. Stops when the customer replies. Drafts only; no invented prices, dates or discounts. |
+| 11 | [RFQ and Drawing Intake Checklist](skills/11-rfq-intake-checklist/) | Checks an incoming RFQ, drawing pack or quote request against an intake checklist, flags missing, unclear and conflicting details (such as a drawing and model on different revisions), and drafts one missing-information request. Drafts only; never prices, quotes or assumes. |
 
 The full 30-day plan stays off this repo so each day can stand on its own.
 

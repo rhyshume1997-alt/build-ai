@@ -19,6 +19,7 @@ This repo also ships a **skill series**: practical, sellable Agent Skills writte
 | 9 | [Enquiry Triage and Reply Drafts](skills/09-enquiry-triage-drafts/) | Sorts new website, email and message enquiries by category and priority, lists missing information, and drafts replies from the business's own facts. Drafts only; no invented prices or dates. |
 | 10 | [Quote Follow-up Drafter](skills/10-quote-follow-up-drafter/) | Turns a sent quote into a short, factual follow-up draft with the exact price, the real expiry date and one clear next question. Stops when the customer replies. Drafts only; no invented prices, dates or discounts. |
 | 11 | [RFQ and Drawing Intake Checklist](skills/11-rfq-intake-checklist/) | Checks an incoming RFQ, drawing pack or quote request against an intake checklist, flags missing, unclear and conflicting details (such as a drawing and model on different revisions), and drafts one missing-information request. Drafts only; never prices, quotes or assumes. |
+| 12 | [Lead Management Workflow](skills/12-lead-management-workflow/) | Pulls leads from forms, email, call logs and the CRM into one pipeline, merges duplicates, qualifies against the business's criteria, sets a next action and owner, and alerts on unanswered, stale and overdue leads. Proposes CRM updates and drafts check-ins for approval; hands first replies and quote follow-ups to Days 9 and 10. |
 
 The full 30-day plan stays off this repo so each day can stand on its own.
 

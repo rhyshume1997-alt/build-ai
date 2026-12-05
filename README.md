@@ -1,5 +1,9 @@
 # Build AI - Sellable Agent Skills & Swarms
 
+## Built with Grok
+
+This project was built mostly with [Grok](https://grok.com) by xAI, used for architecture, code generation and iteration, with ChatGPT and Claude used to finish and polish it.
+
 Repo for AI agent skills, Claude Code swarms, and products we can sell.
 
 This repo also ships a **skill series**: practical, sellable Agent Skills written so you can drop them into Claude Code, GitHub Copilot, or Grok, or hand them to Claude Code to publish in the Library at [buildai.here](https://buildai.here/library).

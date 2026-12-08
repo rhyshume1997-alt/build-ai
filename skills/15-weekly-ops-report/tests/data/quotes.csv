@@ -1,0 +1,13 @@
+id,enquiry,customer,sent,value,decision,decision_date,owner
+Q-1031,E-281,Brackenlea Joinery,2026-10-20,2450.00,won,2026-11-25,Dougie
+Q-1032,E-284,Torrance Pumps Ltd,2026-11-02,860.00,lost,2026-11-24,Dougie
+Q-1033,E-287,Ochil Tractors,2026-11-05,1120.00,,,Dougie
+Q-1034,E-290,Mill Wynd Garage,2026-11-13,3980.00,won,2026-12-02,Aileen
+Q-1035,E-293,Inverkip Boatyard,2026-11-18,640.00,,,Aileen
+Q-1036,E-302,Torrance Pumps Ltd,2026-11-24,1275.50,lost,2026-12-03,Dougie
+Q-1037,E-303,Mill Wynd Garage,2026-11-25,495.00,,,Aileen
+Q-1038,E-304,Ashgrove Kilns,2026-12-01,2310.00,won,2026-12-04,Dougie
+Q-1039,E-305,Kelvinbrae Bakery Ltd,2026-12-02,,,,Aileen
+Q-1040,E-306,Dunmore Signs,2026-12-03,780.00,,,Dougie
+Q-1041,E-308,Rowanbank Marine,2026-12-04,1940.00,,,Aileen
+Q-1042,E-310,Strathy Cycles,2026-12-07,355.00,,,Dougie

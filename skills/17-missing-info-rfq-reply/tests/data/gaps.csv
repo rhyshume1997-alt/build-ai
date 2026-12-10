@@ -1,0 +1,23 @@
+rfq_id,n,item,status,ask,value_a,value_b
+R-2301,1,drawing revision,conflict,,Rev C,Rev B
+R-2301,2,material and grade,missing,,,
+R-2301,3,surface finish,unclear,'black finish' with no process,,
+R-2302,1,quantity,conflict,,50 pieces,500 pieces
+R-2302,2,tolerances,missing,,,
+R-2303,1,drawing,missing,photo only,,
+R-2303,2,material and grade,missing,,,
+R-2303,3,quantity,missing,,,
+R-2303,4,required date,unclear,'soon',,
+R-2305,1,material and grade,missing,,,
+R-2306,1,material and grade,missing,,,
+R-2306,2,finish,missing,,,
+R-2307,1,quantity,missing,,,
+R-2310,1,drawing,missing,,,
+R-2310,2,drawing revision,missing,,,
+R-2310,3,model,missing,,,
+R-2310,4,material and grade,missing,,,
+R-2310,5,quantity,missing,,,
+R-2310,6,tolerances,missing,,,
+R-2310,7,finish,missing,,,
+R-2310,8,inspection requirements,missing,,,
+R-2310,9,required date,missing,,,
